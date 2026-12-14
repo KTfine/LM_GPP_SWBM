@@ -1,0 +1,9 @@
+# Tested with Python 3.10.22. Install the matching CUDA wheel for torch first.
+torch==2.6.0
+transformers==4.57.6
+numpy==1.26.4
+requests==2.34.2
+sentencepiece==0.2.1
+safetensors==0.8.0
+tokenizers==0.22.2
+protobuf==5.29.6

@@ -1,0 +1,18 @@
+{
+  "protocol": "abc-cross-v1-diag8",
+  "training_epochs": 30,
+  "early_stopping": false,
+  "legacy_config_patience_value": 31,
+  "effective_batch": 32,
+  "learning_rate": 0.0002,
+  "max_new_tokens": 64,
+  "seed": 405106,
+  "decode": "greedy",
+  "initialization": "Independent task-prefixed joint fine-tuning from each immutable pretrained revision. No prior trained states.",
+  "development_selection": "Compare all 30 development epochs. Equal weights on generation success, verification (mean of Macro-F1 and first-error step accuracy), and repair success. Break ties by generation, repair, localization, then earlier epoch or fewer parameters and lexicographic repository name across models.",
+  "pretrained_weight_sha256": {
+    "small": "495fa51e204676f1a857a9fc13c4c89f3f5ba9f480b898cebca02add25e6d749",
+    "base": "1dfb70afdcedceb9f9fae2f9b68e004ad934361fb35b9b2bd50b45ea90790fc8",
+    "bart": "1bd3ac8e5b3ac71c77cf18fbcd8b113e0bfceced94c5cfbbb9a2b4bb4781190b"
+  }
+}

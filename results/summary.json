@@ -1,0 +1,462 @@
+{
+  "primary": "base",
+  "models": {
+    "small": {
+      "epoch": 26,
+      "dev_score": 0.49962287869264616,
+      "generation": 14,
+      "macro_f1": 0.6862745098039216,
+      "localized": 12,
+      "repair": 41
+    },
+    "base": {
+      "epoch": 27,
+      "dev_score": 0.6416432145090681,
+      "generation": 22,
+      "macro_f1": 0.6698599852616065,
+      "localized": 12,
+      "repair": 41
+    },
+    "bart": {
+      "epoch": 29,
+      "dev_score": 0.4595486111111111,
+      "generation": 15,
+      "macro_f1": 0.6190476190476191,
+      "localized": 7,
+      "repair": 39
+    }
+  },
+  "diagnostics": {
+    "ood": {
+      "generated": 0,
+      "verified": 42,
+      "repaired": 42,
+      "pair_counts": {
+        "generate": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "verify": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "gen_diagnostic": {
+      "generated": 9,
+      "verified": 0,
+      "repaired": 0,
+      "pair_counts": {
+        "generate": [
+          3,
+          8,
+          9,
+          16
+        ],
+        "verify": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "diagnostic": {
+      "generated": 0,
+      "verified": 7,
+      "repaired": 0,
+      "pair_counts": {
+        "generate": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "verify": [
+          0,
+          8,
+          7,
+          16
+        ]
+      }
+    }
+  },
+  "search": {
+    "dev": {
+      "n": 40,
+      "success": {
+        "direct": 28,
+        "self": 28,
+        "greedy": 28,
+        "both4_top": 35,
+        "both4": 38,
+        "one_both": 34,
+        "goal_eos4_top": 40,
+        "goal_eos4": 40,
+        "one_goal_eos": 39,
+        "grammar4_top": 28,
+        "grammar4": 33,
+        "one_grammar": 28,
+        "physical16_top": 34,
+        "physical16": 38,
+        "physical4_top": 35,
+        "physical4": 38,
+        "one_physical": 34,
+        "plain16_top": 28,
+        "plain16": 36,
+        "plain4_top": 28,
+        "plain4": 33,
+        "one_plain": 28
+      },
+      "shortest": {
+        "direct": 28,
+        "self": 28,
+        "greedy": 28,
+        "both4_top": 35,
+        "both4": 37,
+        "one_both": 34,
+        "goal_eos4_top": 39,
+        "goal_eos4": 39,
+        "one_goal_eos": 34,
+        "grammar4_top": 28,
+        "grammar4": 33,
+        "one_grammar": 28,
+        "physical16_top": 34,
+        "physical16": 37,
+        "physical4_top": 35,
+        "physical4": 37,
+        "one_physical": 34,
+        "plain16_top": 28,
+        "plain16": 35,
+        "plain4_top": 28,
+        "plain4": 33,
+        "one_plain": 28
+      }
+    },
+    "single": {
+      "n": 96,
+      "success": {
+        "direct": 0,
+        "self": 38,
+        "greedy": 64,
+        "both4_top": 83,
+        "both4": 95,
+        "one_both": 79,
+        "goal_eos4_top": 96,
+        "goal_eos4": 96,
+        "one_goal_eos": 91,
+        "grammar4_top": 65,
+        "grammar4": 83,
+        "one_grammar": 64,
+        "physical16_top": 81,
+        "physical16": 96,
+        "physical4_top": 83,
+        "physical4": 95,
+        "one_physical": 78,
+        "plain16_top": 65,
+        "plain16": 93,
+        "plain4_top": 65,
+        "plain4": 83,
+        "one_plain": 64
+      },
+      "shortest": {
+        "direct": 0,
+        "self": 38,
+        "greedy": 64,
+        "both4_top": 83,
+        "both4": 95,
+        "one_both": 77,
+        "goal_eos4_top": 96,
+        "goal_eos4": 96,
+        "one_goal_eos": 80,
+        "grammar4_top": 65,
+        "grammar4": 83,
+        "one_grammar": 64,
+        "physical16_top": 81,
+        "physical16": 96,
+        "physical4_top": 83,
+        "physical4": 95,
+        "one_physical": 77,
+        "plain16_top": 65,
+        "plain16": 93,
+        "plain4_top": 65,
+        "plain4": 83,
+        "one_plain": 64
+      }
+    },
+    "single_controls": {
+      "n": 32,
+      "success": {
+        "direct": 32,
+        "self": 27,
+        "greedy": 32,
+        "both4_top": 32,
+        "both4": 32,
+        "one_both": 32,
+        "goal_eos4_top": 32,
+        "goal_eos4": 32,
+        "one_goal_eos": 32,
+        "grammar4_top": 32,
+        "grammar4": 32,
+        "one_grammar": 32,
+        "physical16_top": 32,
+        "physical16": 32,
+        "physical4_top": 32,
+        "physical4": 32,
+        "one_physical": 32,
+        "plain16_top": 32,
+        "plain16": 32,
+        "plain4_top": 32,
+        "plain4": 32,
+        "one_plain": 32
+      },
+      "shortest": {
+        "direct": 16,
+        "self": 16,
+        "greedy": 16,
+        "both4_top": 16,
+        "both4": 16,
+        "one_both": 16,
+        "goal_eos4_top": 16,
+        "goal_eos4": 16,
+        "one_goal_eos": 16,
+        "grammar4_top": 16,
+        "grammar4": 16,
+        "one_grammar": 16,
+        "physical16_top": 16,
+        "physical16": 16,
+        "physical4_top": 16,
+        "physical4": 16,
+        "one_physical": 16,
+        "plain16_top": 16,
+        "plain16": 16,
+        "plain4_top": 16,
+        "plain4": 16,
+        "one_plain": 16
+      }
+    },
+    "double": {
+      "n": 96,
+      "success": {
+        "direct": 0,
+        "self": 40,
+        "greedy": 63,
+        "both4_top": 82,
+        "both4": 95,
+        "one_both": 77,
+        "goal_eos4_top": 96,
+        "goal_eos4": 96,
+        "one_goal_eos": 93,
+        "grammar4_top": 64,
+        "grammar4": 82,
+        "one_grammar": 63,
+        "physical16_top": 80,
+        "physical16": 95,
+        "physical4_top": 80,
+        "physical4": 93,
+        "one_physical": 76,
+        "plain16_top": 64,
+        "plain16": 92,
+        "plain4_top": 64,
+        "plain4": 81,
+        "one_plain": 63
+      },
+      "shortest": {
+        "direct": 0,
+        "self": 40,
+        "greedy": 60,
+        "both4_top": 80,
+        "both4": 93,
+        "one_both": 72,
+        "goal_eos4_top": 93,
+        "goal_eos4": 93,
+        "one_goal_eos": 76,
+        "grammar4_top": 62,
+        "grammar4": 80,
+        "one_grammar": 60,
+        "physical16_top": 78,
+        "physical16": 91,
+        "physical4_top": 78,
+        "physical4": 91,
+        "one_physical": 72,
+        "plain16_top": 62,
+        "plain16": 89,
+        "plain4_top": 62,
+        "plain4": 79,
+        "one_plain": 60
+      }
+    },
+    "double_controls": {
+      "n": 32,
+      "success": {
+        "direct": 32,
+        "self": 27,
+        "greedy": 32,
+        "both4_top": 32,
+        "both4": 32,
+        "one_both": 32,
+        "goal_eos4_top": 32,
+        "goal_eos4": 32,
+        "one_goal_eos": 32,
+        "grammar4_top": 32,
+        "grammar4": 32,
+        "one_grammar": 32,
+        "physical16_top": 32,
+        "physical16": 32,
+        "physical4_top": 32,
+        "physical4": 32,
+        "one_physical": 32,
+        "plain16_top": 32,
+        "plain16": 32,
+        "plain4_top": 32,
+        "plain4": 32,
+        "one_plain": 32
+      },
+      "shortest": {
+        "direct": 16,
+        "self": 16,
+        "greedy": 16,
+        "both4_top": 16,
+        "both4": 16,
+        "one_both": 16,
+        "goal_eos4_top": 16,
+        "goal_eos4": 16,
+        "one_goal_eos": 16,
+        "grammar4_top": 16,
+        "grammar4": 16,
+        "one_grammar": 16,
+        "physical16_top": 16,
+        "physical16": 16,
+        "physical4_top": 16,
+        "physical4": 16,
+        "one_physical": 16,
+        "plain16_top": 16,
+        "plain16": 16,
+        "plain4_top": 16,
+        "plain4": 16,
+        "one_plain": 16
+      }
+    },
+    "generated": {
+      "n": 40,
+      "success": {
+        "direct": 22,
+        "self": 22,
+        "greedy": 23,
+        "both4_top": 33,
+        "both4": 39,
+        "one_both": 27,
+        "goal_eos4_top": 40,
+        "goal_eos4": 40,
+        "one_goal_eos": 37,
+        "grammar4_top": 23,
+        "grammar4": 29,
+        "one_grammar": 23,
+        "physical16_top": 31,
+        "physical16": 40,
+        "physical4_top": 31,
+        "physical4": 38,
+        "one_physical": 27,
+        "plain16_top": 23,
+        "plain16": 36,
+        "plain4_top": 23,
+        "plain4": 29,
+        "one_plain": 23
+      },
+      "shortest": {
+        "direct": 22,
+        "self": 22,
+        "greedy": 23,
+        "both4_top": 32,
+        "both4": 38,
+        "one_both": 27,
+        "goal_eos4_top": 39,
+        "goal_eos4": 39,
+        "one_goal_eos": 32,
+        "grammar4_top": 23,
+        "grammar4": 29,
+        "one_grammar": 23,
+        "physical16_top": 30,
+        "physical16": 39,
+        "physical4_top": 30,
+        "physical4": 37,
+        "one_physical": 27,
+        "plain16_top": 23,
+        "plain16": 35,
+        "plain4_top": 23,
+        "plain4": 29,
+        "one_plain": 23
+      }
+    }
+  },
+  "wall_pairs": {
+    "dev": {
+      "n": 8,
+      "both": 3
+    },
+    "test": {
+      "n": 8,
+      "both": 3
+    }
+  },
+  "holdout": {
+    "regular/generation": {
+      "n": 80,
+      "draft": 48,
+      "draft_shortest": 46,
+      "greedy": 49,
+      "greedy_shortest": 46,
+      "final": 80,
+      "final_shortest": 70
+    },
+    "regular/single": {
+      "n": 80,
+      "draft": 0,
+      "draft_shortest": 0,
+      "greedy": 60,
+      "greedy_shortest": 60,
+      "final": 80,
+      "final_shortest": 79
+    },
+    "regular/double": {
+      "n": 80,
+      "draft": 0,
+      "draft_shortest": 0,
+      "greedy": 54,
+      "greedy_shortest": 53,
+      "final": 80,
+      "final_shortest": 77
+    },
+    "stress/generation": {
+      "n": 20,
+      "draft": 0,
+      "draft_shortest": 0,
+      "greedy": 0,
+      "greedy_shortest": 0,
+      "final": 15,
+      "final_shortest": 11
+    },
+    "stress/single": {
+      "n": 20,
+      "draft": 0,
+      "draft_shortest": 0,
+      "greedy": 0,
+      "greedy_shortest": 0,
+      "final": 19,
+      "final_shortest": 19
+    },
+    "stress/double": {
+      "n": 20,
+      "draft": 0,
+      "draft_shortest": 0,
+      "greedy": 0,
+      "greedy_shortest": 0,
+      "final": 16,
+      "final_shortest": 14
+    }
+  }
+}

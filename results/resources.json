@@ -1,0 +1,20 @@
+{
+  "environment": {
+    "gpu": "NVIDIA RTX A6000",
+    "python": "3.10.22",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.57.6",
+    "cuda": "12.4"
+  },
+  "gpu_seconds": {
+    "pilots": 35.01052475441247,
+    "runs": 2212.795194534585,
+    "predictions": 19.638776489533484,
+    "feedback_dev": 19.14055709168315,
+    "search_dev": 40.839084406383336,
+    "ablation_dev": 21.572189908474684,
+    "feedback_test": 148.29462325479835,
+    "search_test": 454.3276782752946,
+    "ablation_test": 234.88331625424325
+  }
+}

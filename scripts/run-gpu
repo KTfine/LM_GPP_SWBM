@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -eo pipefail
+cd "$(dirname "$0")/.."
+# Run in the active Python environment. The course server supplies its own launcher.
+exec python scripts/select_gpu.py "$@"

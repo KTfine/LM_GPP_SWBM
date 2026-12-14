@@ -1,0 +1,62 @@
+{
+  "primary": "base",
+  "best_epochs": {
+    "small": 26,
+    "base": 27,
+    "bart": 29
+  },
+  "models": [
+    {
+      "key": "small",
+      "repo": "google/flan-t5-small",
+      "parameter_count": 76961152,
+      "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+      "checkpoint": "runs/small/best_26.pt",
+      "checkpoint_sha256": "cea6f41854bec59cee009c0cd9c637fc6649e48eabf2b41a0df3e44ffbcd0544",
+      "epoch": 26,
+      "tie_break": [
+        0.49962287869264616,
+        0.425,
+        0.625,
+        0.3
+      ],
+      "dev_predictions_sha256": "c411dcc29679067976ed130bfeb89981647a854568e3b93e869c2b2749209612"
+    },
+    {
+      "key": "base",
+      "repo": "google/flan-t5-base",
+      "parameter_count": 247577856,
+      "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+      "checkpoint": "runs/base/best_27.pt",
+      "checkpoint_sha256": "65ebdd476be0430f4da641a71b019e0be2d3cc2d63c8117f7361c022626e04ab",
+      "epoch": 27,
+      "tie_break": [
+        0.6416432145090681,
+        0.7,
+        0.6625,
+        0.35
+      ],
+      "dev_predictions_sha256": "c86336109df7a116578a6c7e6daee18ac0b7945082744d84ab1bcc2d48545208"
+    },
+    {
+      "key": "bart",
+      "repo": "facebook/bart-base",
+      "parameter_count": 139420416,
+      "revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177",
+      "checkpoint": "runs/bart/best_29.pt",
+      "checkpoint_sha256": "f5db3fe7ba64087533648f70985c228ddd8c2f27eabdd5c176fa3eeaf3633beb",
+      "epoch": 29,
+      "tie_break": [
+        0.4595486111111111,
+        0.425,
+        0.55,
+        0.25
+      ],
+      "dev_predictions_sha256": "ed7ec55258dfdfea2a200f954c8c672ea080f9fbc3fd277b321a9e77e33b6379"
+    }
+  ],
+  "dev_sha256": "c288e3afc952405af9f7c8e39ec8113610c56440180b5a6d4e02e18d82cb135a",
+  "all_dev_epochs_rescored": 90,
+  "fixed_protocol_sha256": "c82605f0edf77010339d4a9634146e4fd0a39082567b39af9e9b32336cf76b8b",
+  "locked_utc": "2026-12-14T07:21:08.211414+00:00"
+}
